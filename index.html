@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zerodha Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">Zerodha</div>
+      <ul>
+        <li><a href="#">Signup</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="https://zerodha.com/static/images/landing.png" alt="Zerodha" />
+      <h1>Invest in everything</h1>
+      <p>Online platform to invest in stocks, mutual funds, and more</p>
+      <button onclick="openLogin()">Login</button>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+      <div class="modal-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="User ID" />
+        <input type="password" placeholder="Password" />
+        <button>Login</button>
+        <p onclick="closeLogin()">Close</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
